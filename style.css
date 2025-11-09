@@ -1,0 +1,332 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+    transition: 0.3s;
+}
+:root{
+  --fundo: #cf1010;
+  --texto: black;
+}
+.darkmode{
+  --fundo: #5d0909;
+  --texto: white;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 7vh;
+
+}
+header a{
+  text-decoration: none;
+  color: var(--texto);
+}
+
+body{
+  background-color: var(--fundo);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+}
+
+main{
+  background-image: url(mouthwashing-header.jpg);
+  height: 80vh;
+  background-size: cover;
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: multiply;
+  display: grid;
+  grid-template-columns: repeat( 4, 1fr);
+  gap: 30px;
+  align-items: center;
+  padding: 2%;
+}
+
+
+
+main img{
+  height: 150px;
+  border-radius: 20%;
+}
+
+main img:hover{
+  height: 180px;;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: red;
+  }
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+
+
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+  background-color: rgb(0,0,0); 
+  background-color: rgba(0,0,0,0.4); 
+}
+
+
+.modal-content {
+  background-color: #ff9595;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #660000;
+  width: 40%; 
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.close1 {
+  color: #660000;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close1:hover,
+.close1:focus {
+  color: #660000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.close2 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close2:hover,
+  .close2:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .close3 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close3:hover,
+  .close3:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .close4 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close4:hover,
+  .close4:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .close5 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close5:hover,
+  .close5:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .close6 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close6:hover,
+  .close6:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .close7 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close7:hover,
+  .close7:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .close8 {
+    color: #660000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close8:hover,
+  .close8:focus {
+    color: #660000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  
+
+footer{
+  display: grid;
+  grid-template-columns: repeat( 3, 1fr);
+  align-items: center;
+  padding-left: 2%;
+  color: var(--texto);
+}
+
+
+
+.cadastro{
+  padding: 2%;
+  align-items: center;
+
+}
+.cadastro label{
+  font-size: 20px;
+  color: #893939;
+}
+
+.cadastro label:hover{
+  color: white;
+  transition: 0.3s;
+}
+
+.cadastro input{
+  padding: 1%;
+
+}
+
+.meio{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 2%;
+}
+
+.button {
+  border-radius: 4px;
+  background-color: #5d0909;
+  border: none;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 18px;
+  padding: 10px;
+  width: 100px;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-right: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+  right: 0;
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalStorage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href=""> Lorem </a>
+        <a href=""> Lorem </a>
+        <a href=""> Lorem </a>
+        <a href=""> Lorem </a>
+        <a href=""> Lorem </a>
+
+        <label class="switch">
+            <input type="checkbox" id="dark-mode-toggle" onclick="dark()">
+            <span class="slider round"></span>
+          </label>
+
+    </header>
+    <main>
+        <img  id="Btn1" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn2" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn3" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn4" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn5" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn6" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn7" src="mouthwashing-button-1697705083944.webp" alt="">
+        <img  id="Btn8" src="mouthwashing-button-1697705083944.webp" alt="">
+
+
+        <div id="Modal1" class="modal">
+
+            <div class="modal-content">
+                <span class="close1">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+
+        </div>
+        </div>
+
+        <div id="Modal2" class="modal">
+
+            <div class="modal-content">
+                <span class="close2">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        <div id="Modal3" class="modal">
+
+            <div class="modal-content">
+                <span class="close3">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        <div id="Modal4" class="modal">
+
+            <div class="modal-content">
+                <span class="close4">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone1" placeholder="TELEFONE" oninput=mascara_telefone1() maxlength="14">
+                    <input type="text" name="login" id="cpf1" placeholder="CPF" oninput=mascara_cpf1() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg1" placeholder="RG" oninput=mascara_rg1() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+
+        </div>
+
+        <div id="Modal5" class="modal">
+
+            <div class="modal-content">
+                <span class="close5">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        <div id="Modal6" class="modal">
+
+            <div class="modal-content">
+                <span class="close6">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        <div id="Modal7" class="modal">
+
+            <div class="modal-content">
+                <span class="close7">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        <div id="Modal8" class="modal">
+
+            <div class="modal-content">
+                <span class="close8">&times;</span>
+                <div class="cadastro">
+                    <label>Preencha os dados a seguir:</label> <br>
+                    <div class="meio">
+                    <input type="text" name="login" id="nome" placeholder="NOME" maxlength="35">
+                    <input type="text" name="login" id="endereco" placeholder="ENDERECO" maxlength="40"> 
+                    <input type="text" name="login" id="telefone" placeholder="TELEFONE" oninput=mascara_telefone() maxlength="14">
+                    <input type="text" name="login" id="cpf" placeholder="CPF" oninput=mascara_cpf() maxlength="14"> 
+                    <input type="text" name="login" id="idade" placeholder="IDADE"  maxlength="3">
+                    <input type="text" name="login" id="rg" placeholder="RG" oninput=mascara_rg() maxlength="12" >
+                    </div>
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <button class="button"><span> Send </span></button>
+            </div>
+            </div>
+
+        </div>
+
+        
+
+
+    </main>
+
+    <footer>
+        <h1>Lorem</h1>
+        <h1>Lorem</h1>
+        <h1>Lorem</h1>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        <p>Lorem</p>
+        
+    </footer>
+    
+<script src="script.js" defer></script>
+</body>
+</html>
